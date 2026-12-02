@@ -7,7 +7,7 @@ canonical: http://johnmoehrke.github.io/RelatedPersonConsent
 name: JohnMoehrkeRelatedPersonConsent
 title: "JohnMoehrke RelatedPerson Consent"
 description: This Implementation Guide addresses RelatedPerson representative rational and authorization using a Consent resource.
-status: draft
+status: active
 version: 0.1.0
 #fhirVersion: 4.3.0
 #fhirVersion: 4.3.0-snapshot1
@@ -30,8 +30,6 @@ extension:
     valueCode: trial-use
   - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-fmm
     valueInteger: 1
-  - url: http://hl7.org/fhir/StructureDefinition/fmm-definition
-    valueUrl: http://example.com/maturity.html
 
 parameters:  # see https://confluence.hl7.org/display/FHIR/Implementation+Guide+Parameters
   path-resource:
@@ -48,6 +46,7 @@ parameters:  # see https://confluence.hl7.org/display/FHIR/Implementation+Guide+
   apply-jurisdiction: 'true'
   apply-publisher: 'true'
   apply-version: 'true'
+  fmm-definition: maturity.html
   auto-oid-root: 1.3.6.1.4.1.66281.5
 # ╭────────────────────────────────────────────menu.xml────────────────────────────────────────────╮
 # │  To use a provided input/includes/menu.xml file, delete the "menu" property below.             │

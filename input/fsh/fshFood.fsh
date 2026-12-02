@@ -137,20 +137,6 @@ Used within a Resource to indicate that the activity enabled by the Resource is 
 * valueReference 1..1
 * ^extension[http://hl7.org/fhir/StructureDefinition/structuredefinition-fmm].valueInteger = 0
 
-Extension: AuthorizingConsentRetired
-Id: JFM-authorizingConsentRetired
-Title: "Retired Extension that points at an authorizing Consent"
-Description: """
-Retired:
-Used within a Resource to indicate that the activity enabled by the Resource is authorized by the Consent indicated. For example: Used within a RelatedParty to indicate the Consent the Patient has given authorizing the RelatedParty relationship to exist.
-
-Experimenting with extensions marked as status retired
-"""
-* ^context[+].type = #element
-* ^context[=].expression = "RelatedPerson"
-* ^status = #retired
-* value[x] only Reference(Consent)
-* valueReference 1..1
 
 
 
@@ -245,7 +231,7 @@ Description: "ValueSet of the Authorized purposesOfUse types"
 // second example - Durable Power of Attorney (POA) of an elderly adult authorizing a non-relative legal attorney.
 Instance: ex-powerOfAttorney
 InstanceOf: DocumentReference
-Title: "DocumentReference Consent Paperwork example"
+Title: "DocumentReference Consent of Durable Power of Attorney example"
 Description: "The Legal text with legal signature of the Durable Power of Attorney"
 Usage: #example
 * meta.security = http://terminology.hl7.org/CodeSystem/v3-ActReason#HTEST

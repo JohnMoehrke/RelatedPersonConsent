@@ -65,7 +65,7 @@ These are example instances that show what data produced and consumed by systems
 | [Child Patient](Patient-ex-child.md) | Child Patient |
 | [Consent of Elderly giving Power of Attorney](Consent-ex-poa.md) | Consent justifying RelatedPerson (the attorney) and authorizing power of attorney, and limited access to non-sensitive information. |
 | [DocumentReference Consent Paperwork example](DocumentReference-ex-documentreference.md) | DocumentReference example of the paperwork of the Consent |
-| [DocumentReference Consent Paperwork example](DocumentReference-ex-powerOfAttorney.md) | The Legal text with legal signature of the Durable Power of Attorney |
+| [DocumentReference Consent of Durable Power of Attorney example](DocumentReference-ex-powerOfAttorney.md) | The Legal text with legal signature of the Durable Power of Attorney |
 | [Elderly Patient example](Patient-ex-elderly.md) | The Elderly Patient. |
 | [Example Organization holding the data](Organization-ex-organization.md) | The Organization that holds the data, and enforcing any Consents |
 | [Father - Related Person](RelatedPerson-ex-father.md) | Related Father of the Patient authorized by a Consent |
